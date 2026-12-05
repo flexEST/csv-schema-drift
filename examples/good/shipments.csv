@@ -1,0 +1,4 @@
+shipment_id,depot_code,inventory_sku,item_count,declared_value,ship_date,insured
+101,BAK-X,LAMP100,12,379.25,2026-12-03,true
+102,GAN-Y,LAMP100,4,124.80,2026-12-04,false
+103,,,1,18.25,2026-12-04,false

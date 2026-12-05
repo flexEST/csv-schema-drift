@@ -1,0 +1,29 @@
+{
+  "tables": {
+    "shipments": {
+      "file": "shipments.csv",
+      "columns": {
+        "shipment_id": {"type": "integer"},
+        "depot_code": {"type": "text"},
+        "inventory_sku": {"type": "text"},
+        "item_count": {"type": "integer", "required": true},
+        "declared_value": {"type": "decimal", "required": true},
+        "ship_date": {"type": "date", "required": true},
+        "insured": {"type": "boolean", "required": true}
+      },
+      "primary_key": ["shipment_id"],
+      "foreign_keys": [
+        {"columns": ["depot_code", "inventory_sku"], "references": "inventory"}
+      ]
+    },
+    "inventory": {
+      "file": "inventory.csv",
+      "columns": {
+        "depot_code": {"type": "text"},
+        "sku": {"type": "text"},
+        "label": {"type": "text", "required": true}
+      },
+      "primary_key": ["depot_code", "sku"]
+    }
+  }
+}
